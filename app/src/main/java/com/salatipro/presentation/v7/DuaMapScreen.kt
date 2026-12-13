@@ -321,12 +321,13 @@ private fun PersonalDuaMapCanvas(
             }
         }
 
-        StatusPill(
-            text = "خريطة خاصة غير متصلة بالإنترنت • ${pins.size} نقطة",
-            containerColor = Color.Black.copy(alpha = 0.35f),
-            contentColor = Color.White,
-            modifier = Modifier.align(Alignment.TopStart).padding(12.dp)
-        )
+        Box(modifier = Modifier.align(Alignment.TopStart).padding(12.dp)) {
+            StatusPill(
+                text = "خريطة خاصة غير متصلة بالإنترنت • ${pins.size} نقطة",
+                containerColor = Color.Black.copy(alpha = 0.35f),
+                contentColor = Color.White
+            )
+        }
 
         val active = pins.firstOrNull { it.id == selectedId } ?: pins.firstOrNull()
         if (active != null) {

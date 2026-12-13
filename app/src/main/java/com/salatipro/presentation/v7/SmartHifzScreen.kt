@@ -197,7 +197,7 @@ fun SmartHifzScreen(viewModel: MainViewModel, onBack: () -> Unit) {
                             verticalAlignment = Alignment.CenterVertically
                         ) {
                             Text(
-                                "آية ${currentAyah.numberInSurah} من ${ayahs.size}",
+                                "آية ${currentAyah.ayahNumber} من ${ayahs.size}",
                                 style = MaterialTheme.typography.titleMedium,
                                 fontWeight = FontWeight.Bold,
                                 color = MaterialTheme.colorScheme.primary

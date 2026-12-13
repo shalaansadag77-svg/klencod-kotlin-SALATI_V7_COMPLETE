@@ -265,7 +265,7 @@ fun V7ExtrasScreen(viewModel: MainViewModel, onBack: () -> Unit) {
                             listOf(p.fajr, p.dhuhr, p.asr, p.maghrib, p.isha).count { it }
                         }
                         val fastedDays = fastingLogs.count { it.fasted }
-                        val totalTasbih = tasbihCounters.sumOf { it.totalCount }
+                        val totalTasbih = tasbihCounters.sumOf { it.totalAllTime }
                         item {
                             SalatiCard {
                                 Text("ملخص تقرير العبادة الشهري", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
